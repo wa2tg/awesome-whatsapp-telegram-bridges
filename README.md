@@ -54,6 +54,8 @@ Guides: [Telegram channel to WhatsApp channel](https://wa2tg.app/telegram-channe
 
 **[WHAMetrics Bridge](https://whametrics.com)**: managed, no-code forwarding between WhatsApp and Telegram, with filtering options and a published guide for Telegram channel → WhatsApp channel. Check their site for current pricing and limits.
 
+**[BridgeWire](https://www.bridgewire.cloud/)** is a hosted Telegram and WhatsApp forwarding service. It supports Telegram → WhatsApp Channel forwarding for text, photos and videos, with filtering and delivery logs. It links your own WhatsApp account by QR. WhatsApp forwarding starts at £7.99/month; the free plan is Telegram-only.
+
 ## No-code automation (you build the flow)
 
 **Zapier / Make / n8n.** Connect triggers and actions, but you still need a WhatsApp API provider on the WhatsApp side, and you build and maintain the flow. Good for custom logic; hours to set up; per-task pricing.
